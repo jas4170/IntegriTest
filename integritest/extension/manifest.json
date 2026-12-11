@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "IntegriTest Monitor",
+  "version": "1.0",
+  "description": "Monitors student behavior on Google Forms and Microsoft Forms.",
+  "permissions": ["storage", "tabs"],
+  "host_permissions": [
+    "https://docs.google.com/forms/*",
+    "https://forms.office.com/*",
+    "https://forms.microsoft.com/*",
+    "https://integritest.freehosting.dev/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://docs.google.com/forms/*",
+        "https://forms.office.com/*",
+        "https://forms.microsoft.com/*"
+      ],
+      "js": ["content.js"]
+    }
+  ]
+}

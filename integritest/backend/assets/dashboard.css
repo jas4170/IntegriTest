@@ -1,0 +1,55 @@
+:root {
+  --blue-50:  #eff6ff;
+  --blue-100: #dbeafe;
+  --blue-200: #bfdbfe;
+  --blue-500: #3b82f6;
+  --blue-600: #2563eb;
+  --blue-700: #1d4ed8;
+  --blue-900: #1e3a8a;
+}
+
+body { font-family: Arial, sans-serif; margin: 0; background: var(--blue-50); color: #1e293b; }
+
+.header {
+  display: flex; justify-content: space-between; align-items: center;
+  background: var(--blue-700); color: #fff; padding: 18px 30px; margin-bottom: 25px;
+}
+.header h1 { margin: 0; font-size: 22px; }
+.header a { color: var(--blue-100); }
+
+.card {
+  background: #fff; padding: 20px; border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(29,78,216,0.08);
+  margin: 0 30px 25px 30px;
+  border: 1px solid var(--blue-100);
+}
+.card h3 { margin-top: 0; color: var(--blue-900); }
+
+input[type="text"], input[type="number"], select {
+  border: 1px solid var(--blue-200); border-radius: 6px; padding: 8px 10px;
+}
+input:focus, select:focus { outline: none; border-color: var(--blue-500); box-shadow: 0 0 0 3px var(--blue-100); }
+
+button, input[type="submit"] {
+  background: var(--blue-600); color: #fff; border: none;
+  padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 600;
+}
+button:hover { background: var(--blue-700); }
+
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th, td { border: 1px solid var(--blue-100); padding: 10px; text-align: left; }
+th { background: var(--blue-50); color: var(--blue-900); }
+tr:hover td { background: #f8fbff; }
+
+.badge-high { background: #fee2e2; color: #b91c1c; padding: 3px 10px; border-radius: 20px; font-weight: bold; }
+.badge-ok { background: #dcfce7; color: #15803d; padding: 3px 10px; border-radius: 20px; }
+.badge-progress { background: var(--blue-100); color: var(--blue-700); padding: 3px 10px; border-radius: 20px; font-size: 12px; }
+
+#logModal {
+  display:none; position:fixed; top:10%; left:20%; width:60%; background:#fff;
+  padding:25px; border-radius: 10px; border-top: 5px solid var(--blue-600);
+  box-shadow: 0 10px 30px rgba(30,58,138,0.25); max-height:70vh; overflow-y:auto;
+}
+#logModal h3 { color: var(--blue-900); margin-top: 0; }
+#logContent ul { padding-left: 18px; }
+#logContent li { margin-bottom: 8px; }
